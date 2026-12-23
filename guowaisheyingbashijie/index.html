@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国外摄影_海外旅拍攻略_出境摄影器材指南</title>
+<meta name="description" content="国外摄影品牌官网，分享海外旅拍路线、出境摄影器材清单与国外摄影作品精选，提供定制化国外摄影与旅行拍摄服务。">
+<meta name="keywords" content="国外摄影,海外旅拍,出境摄影,国外摄影师,旅拍攻略">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12182b;
+  --ink-2:#2c3550;
+  --muted:#5b657f;
+  --primary:#1f5fa8;
+  --primary-dark:#143c6b;
+  --accent:#e2762b;
+  --accent-soft:#fde8d6;
+  --surface:#f4f7fb;
+  --line:#d7e0ec;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,24,43,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4.6vw,3rem)}
+h2{font-size:clamp(1.45rem,3vw,2.1rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.1em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.28rem;letter-spacing:.02em;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:2rem;height:2rem;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;
+  width:2.75rem;height:2.55rem;display:grid;place-items:center;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);margin:3px 0;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.primary-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.2rem;flex-wrap:wrap}
+.primary-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{background:var(--surface);color:var(--primary);outline:none}
+.primary-nav a:focus-visible{box-shadow:0 0 0 2px var(--primary)}
+.nav-cta{
+  background:var(--accent);color:#fff;border-radius:10px;padding:.5rem 1rem;
+  font-size:.9rem;font-weight:600;white-space:nowrap;transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(226,118,43,.32)}
+@media (max-width:900px){
+  .nav-toggle{display:grid}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .primary-nav.open{max-height:70vh;overflow:auto;box-shadow:var(--shadow)}
+  .primary-nav ul{flex-direction:column;padding:.5rem 1.1rem 1rem;gap:.1rem}
+  .primary-nav a{padding:.75rem .6rem}
+  .nav-cta{display:none}
+}
+@media (min-width:901px){
+  .nav-toggle{display:none}
+  .primary-nav{margin-left:auto}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(18,36,66,.92),rgba(20,60,107,.66) 55%,rgba(226,118,43,.42)),
+    url("https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(3.4rem,9vw,7rem) 1.1rem;
+  display:grid;gap:1.6rem;grid-template-columns:1fr;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;align-self:flex-start;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.35rem .85rem;border-radius:999px;font-size:.83rem;letter-spacing:.04em;
+}
+.hero h1{max-width:22ch;text-shadow:0 2px 18px rgba(0,0,0,.28)}
+.hero-lead{max-width:56ch;font-size:1.03rem;color:#f2f6fb}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.8rem 1.5rem;border-radius:12px;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:none;font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(226,118,43,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1rem;
+  margin-top:.6rem;border-top:1px solid rgba(255,255,255,.28);padding-top:1.3rem;
+}
+.hero-stats strong{display:block;font-size:1.5rem;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#e6eef7}
+
+/* sections */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.6rem,6vw,4.4rem) 1.1rem}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--primary);font-weight:700;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);margin:0}
+
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(268px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9cde4}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dde5ef}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body p{color:var(--muted);font-size:.93rem;margin:0}
+.tag{
+  display:inline-block;background:var(--accent-soft);color:#9c4a10;
+  font-size:.76rem;padding:.18rem .6rem;border-radius:999px;font-weight:600;
+  align-self:flex-start;
+}
+.card-foot{
+  margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+  display:flex;align-items:center;gap:.6rem;justify-content:space-between;
+}
+.meta{font-size:.78rem;color:var(--muted)}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  background:var(--surface);border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{background:#e8f0fa;border-color:var(--primary);color:var(--primary)}
+.icon-btn:focus-visible{outline:2px solid var(--primary);outline-offset:1px}
+.icon-btn:active{transform:scale(.96)}
+.icon-btn.liked{background:#fdeaea;border-color:#e08b8b;color:#b03535}
+.icon-btn.saved{background:#fbf3dc;border-color:#dfc074;color:#8a6415}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:1px}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:10px;padding:.35rem .7rem;background:#fff;
+  min-width:210px;flex:0 1 260px;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;width:100%;background:transparent;color:var(--ink)}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,95,168,.12)}
+.empty-note{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:12px;color:var(--muted);text-align:center}
+.empty-note.show{display:block}
+
+/* feature split */
+.split{
+  display:grid;gap:1.6rem;grid-template-columns:1fr;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;overflow:hidden;
+}
+@media (min-width:860px){
+  .split{grid-template-columns:1.05fr 1fr;padding:1.6rem}
+  .split.reverse .split-media{order:2}
+}
+.split-media img{border-radius:12px;object-fit:cover;aspect-ratio:4/3;width:100%}
+.split-text h3{font-size:1.25rem}
+.split-text ul{color:var(--muted);font-size:.94rem}
+.split-text li{margin-bottom:.35rem}
+
+/* steps */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:block;font-size:1.7rem;font-weight:800;color:#e3ebf5;line-height:1;margin-bottom:.5rem;
+}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 3rem 1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  position:relative;font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--primary);transition:transform .25s;line-height:1;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;color:var(--muted);font-size:.94rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(115deg,var(--primary-dark),var(--primary) 70%);
+  color:#fff;
+}
+.band-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,3.8rem) 1.1rem;
+  display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+}
+.band h2{color:#fff}
+.band p{color:#dfe9f5;margin:0}
+.quote{
+  background:rgba(255,255,255,.10);border-left:3px solid var(--accent);
+  padding:1rem 1.1rem;border-radius:0 12px 12px 0;font-size:.94rem;color:#eef4fb;
+}
+
+/* footer */
+.site-footer{background:var(--ink);color:#c9d3e4;padding:2.6rem 0 1.4rem}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:0 1.1rem;
+  display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c9d3e4;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0}
+.site-footer li{margin-bottom:.4rem}
+.copyright{
+  max-width:1180px;margin:1.8rem auto 0;padding:1.1rem 1.1rem 0;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;color:#96a3ba;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.88rem;box-shadow:var(--shadow);z-index:120;transition:transform .32s ease;
+  max-width:88vw;
+}
+.toast.show{transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,24,43,.55);display:none;
+  place-items:center;padding:1.1rem;z-index:130;
+}
+.modal.open{display:grid}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-top:0}
+.modal-card p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  float:right;background:var(--surface);border:1px solid var(--line);border-radius:9px;
+  width:2.1rem;height:2.1rem;cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal-close:hover{background:#e8f0fa}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:100;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--primary);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(20,60,107,.34);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top" aria-label="国外摄影 首页">
+      <span class="logo-mark" aria-hidden="true">摄</span>国外摄影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#routes">海外路线</a></li>
+        <li><a href="#gear">器材清单</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#contact">预约国外摄影</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <span class="hero-badge">已服务 1,800+ 组出境拍摄家庭</span>
+      <h1 id="heroTitle">国外摄影，把世界的光留在你的相册里</h1>
+      <p class="hero-lead">
+        国外摄影不只是按下快门，而是一整套关于光线、路线、器材与故事的准备。我们用十余年出境拍摄经验，
+        把冰岛的极光、地中海的午后、京都的清晨与非洲草原的日落，变成可以带回家的影像。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">预约国外摄影档期</a>
+        <a class="btn btn-ghost" href="#routes">查看热门海外路线</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12 年</strong><span>国外摄影从业经验</span></div>
+        <div><strong>37 国</strong><span>已落地拍摄国家与地区</span></div>
+        <div><strong>6,400+</strong><span>套出境摄影成片交付</span></div>
+        <div><strong>24 小时</strong><span>跨时区沟通响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="section-head">
+      <span class="eyebrow">Brand Story</span>
+      <h2 id="aboutTitle">我们如何理解国外摄影</h2>
+      <p>
+        很多客户第一次听说国外摄影，会担心语言、签证、天气与器材托运会带来麻烦。事实上，一场成熟的国外摄影项目，
+        从出发前三个月就开始了：路线选择、光线时刻表、当地许可、器材防水与电池管理，每一步都决定了成片的下限。
+      </p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="国外摄影团队在峡湾清晨拍摄风光" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">光线优先</span>
+          <h3>跟着光线安排行程</h3>
+          <p>国外摄影最贵的资源不是设备，而是自然光。我们以日出、黄金时刻和蓝调时刻为坐标倒推行程，让每个目的地都在最合适的时间被记录。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=70" alt="摄影师在旅行途中检查相机与镜头">
+        </div>
+        <div class="card-body">
+          <span class="tag">器材管理</span>
+          <h3>轻量化出境装备</h3>
+          <p>国外摄影的行李箱空间有限。我们依据路线气候与拍摄主题，给出机身、镜头、三脚架与备份方案，避免带了一堆却用不上的器材。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="国外摄影作品中的星空与山脉夜景">
+        </div>
+        <div class="card-body">
+          <span class="tag">故事表达</span>
+          <h3>让照片能被记住</h3>
+          <p>好的国外摄影既讲风景也讲人。我们把当地建筑、街道气味、方言与生活节奏写进拍摄脚本，让影像有辨识度，而不是千篇一律的打卡照。</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="routes" aria-labelledby="routesTitle">
+    <div class="section-head">
+      <span class="eyebrow">Destinations</span>
+      <h2 id="routesTitle">热门国外摄影路线与作品</h2>
+      <p>点击下方标签筛选不同风格的海外旅拍路线，也可以在搜索框中输入国家、主题或器材关键词。</p>
+    </div>
+    <div class="filter-bar" role="group" aria-label="路线筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部路线</button>
+      <button class="chip" data-filter="风光" aria-pressed="false">风光</button>
+      <button class="chip" data-filter="人像" aria-pressed="false">人像</button>
+      <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+      <button class="chip" data-filter="星空" aria-pressed="false">星空</button>
+      <label class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="routeSearch" placeholder="搜索目的地或主题" aria-label="搜索国外摄影路线">
+      </label>
+    </div>
+    <div class="grid grid-3" id="routeGrid">
+      <article class="card" data-cat="风光 星空" data-keywords="冰岛 极光 峡湾 国外摄影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1494548162494-384bba4ab999?auto=format&fit=crop&w=800&q=70" alt="冰岛极光下的国外摄影风光作品" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">风光 · 星空</span>
+          <h3>冰岛环岛极光摄影</h3>
+          <p>九天的南岸环线，覆盖黑沙滩、冰川湖与瀑布群。夜间保留三个追光窗口，使用三脚架与高感长曝记录绿色光带。</p>
+          <div class="card-foot">
+            <span class="meta">9 天 8 晚 · 建议 11—2 月</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="126" aria-label="点赞冰岛环岛极光摄影">👍 <span>126</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏冰岛环岛极光摄影">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="人像 城市" data-keywords="京都 和服 旅拍 国外摄影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=70" alt="京都清晨街巷中的国外摄影人像拍摄" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">人像 · 城市</span>
+          <h3>京都清晨和服旅拍</h3>
+          <p>避开游客高峰，从六点开始拍摄石阶、鸟居与木造町屋。使用 50mm 定焦与浅景深，保留人物与街景的呼吸感。</p>
+          <div class="card-foot">
+            <span class="meta">5 天 4 晚 · 建议 3—5 月</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="98" aria-label="点赞京都清晨和服旅拍">👍 <span>98</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏京都清晨和服旅拍">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="风光 城市" data-keywords="地中海 圣托里尼 旅拍 国外摄影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=70" alt="圣托里尼蓝白建筑中的国外摄影情侣旅拍" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">风光 · 城市</span>
+          <h3>地中海蓝白旅拍</h3>
+          <p>以白墙与海面为背景，用自然光营造干净通透的肤色。傍晚安排悬崖教堂与海港长曝，记录日落到灯火亮起的过渡。</p>
+          <div class="card-foot">
+            <span class="meta">7 天 6 晚 · 建议 5—9 月</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="143" aria-label="点赞地中海蓝白旅拍">👍 <span>143</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏地中海蓝白旅拍">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="风光" data-keywords="东非 草原 动物 国外摄影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=70" alt="东非草原上野生动物拍摄的国外摄影场景" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">风光</span>
+          <h3>东非草原野生动物</h3>
+          <p>清晨与黄昏乘车追踪兽群，使用长焦与高速连拍捕捉奔跑瞬间。行程强调车辆遮挡、防尘与备用电池管理。</p>
+          <div class="card-foot">
+            <span class="meta">8 天 7 晚 · 建议 7—10 月</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="87" aria-label="点赞东非草原野生动物">👍 <span>87</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏东非草原野生动物">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="城市 人像" data-keywords="巴黎 街头 婚纱 国外摄影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=70" alt="巴黎街头与塞纳河畔的国外摄影婚纱拍摄" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">城市 · 人像</span>
+          <h3>巴黎街头婚纱摄影</h3>
+          <p>以石桥、咖啡馆与河岸为线索，拍摄松弛的旅行感婚纱。雾天与阴天反而更适合拍出柔和的层次与情绪。</p>
+          <div class="card-foot">
+            <span class="meta">6 天 5 晚 · 建议 4—6 月</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="112" aria-label="点赞巴黎街头婚纱摄影">👍 <span>112</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏巴黎街头婚纱摄影">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="星空" data-keywords="新西兰 银河 延时 国外摄影">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="新西兰南岛夜空银河的国外摄影作品" loading="lazy">
+        </div>
+        <div class="card-body">
+          <span class="tag">星空</span>
+          <h3>新西兰南岛银河延时</h3>
+          <p>在暗夜保护区内拍摄银河拱桥与湖面倒影，配合延时与堆栈，兼顾前景细节与星点清晰度。</p>
+          <div class="card-foot">
+            <span class="meta">10 天 9 晚 · 建议 12—3 月</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="76" aria-label="点赞新西兰南岛银河延时">👍 <span>76</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏新西兰南岛银河延时">☆ 收藏</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-note" id="emptyNote">没有找到匹配的国外摄影路线，试试更换关键词，例如“极光”“京都”或“星空”。</p>
+  </section>
+
+  <section class="section" id="gear" aria-labelledby="gearTitle">
+    <div class="section-head">
+      <span class="eyebrow">Gear Guide</span>
+      <h2 id="gearTitle">国外摄影器材与打包清单</h2>
+      <p>器材不必最贵，但一定要与目的地气候和拍摄节奏匹配。以下是我们长期验证过的出场配置。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70" alt="出国拍摄前整理的相机镜头与存储卡器材清单" loading="lazy">
+        </div>
+        <div class="split-text">
+          <h3>机身与镜头：三镜覆盖全场景</h3>
+          <ul>
+            <li>广角 16–35mm：建筑、峡湾、室内与狭窄街道。</li>
+            <li>标准 24–70mm：路线主力，兼顾人像与环境。</li>
+            <li>长焦 70–200mm：压缩远景、动物与人物特写。</li>
+            <li>定焦 50mm：弱光与安静场合的高质量补充。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="split reverse">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=70" alt="摄影师在国外摄影行程中整理滤镜与三脚架">
+        </div>
+        <div class="split-text">
+          <h3>附件与备份：决定成片完整度</h3>
+          <ul>
+            <li>碳纤维三脚架与快装板，长曝与夜景的稳定基础。</li>
+            <li>ND 与 CPL 滤镜，处理瀑布、海面与反光。</li>
+            <li>三块以上电池与双充，低温环境优先密封保存。</li>
+            <li>双卡备份与移动硬盘，每天收工即时归档。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="section-head">
+      <span class="eyebrow">Selected Works</span>
+      <h2 id="worksTitle">国外摄影作品与客户反馈</h2>
+      <p>以下作品来自近三年的境外拍摄项目，覆盖风光、人像与城市纪实三类主线。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="国外摄影作品集里的雪山晨雾与徒步人物" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>阿尔卑斯晨雾徒步</h3>
+          <p>清晨五点半抵达山脊，逆光下雾层被切割成阶梯状，人物剪影与环境形成强烈秩序。</p>
+          <div class="card-foot"><span class="meta">风光 · 瑞士</span>
+            <div class="actions"><button class="icon-btn like-btn" data-count="64" aria-label="点赞阿尔卑斯晨雾徒步">👍 <span>64</span></button></div>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=800&q=70" alt="国外摄影城市街景中行走的旅人" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>威尼斯水道慢门</h3>
+          <p>用慢门抹平水面波纹，拱桥与门窗成为稳定构图骨架，长曝光让游客流变成柔和的色带。</p>
+          <div class="card-foot"><span class="meta">城市 · 意大利</span>
+            <div class="actions"><button class="icon-btn like-btn" data-count="58" aria-label="点赞威尼斯水道慢门">👍 <span>58</span></button></div>
+          </div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=800&q=70" alt="国外摄影中的海边逆光人像" loading="lazy">
+        </div>
+        <div class="card-body">
+          <h3>海岸逆光人像</h3>
+          <p>日落前二十分钟的侧逆光勾勒人物轮廓，使用补光板平衡面部，保留暖调氛围。</p>
+          <div class="card-foot"><span class="meta">人像 · 希腊</span>
+            <div class="actions"><button class="icon-btn like-btn" data-count="71" aria-label="点赞海岸逆光人像">👍 <span>71</span></button></div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="band" style="border-radius:var(--radius);margin-top:1.8rem;overflow:hidden">
+      <div class="band-inner" style="padding:1.8rem 1.4rem">
+        <div>
+          <h3 style="color:#fff;margin-bottom:.4rem">客户怎么说</h3>
+          <p>真实拍摄体验，来自不同国家的出境项目。</p>
+        </div>
+        <div class="quote">“第一次国外摄影最怕语言不通和天气翻车，团队提前一周发了逐小时天气与备选机位，最后成片比想象中好很多。”</div>
+        <div class="quote">“器材清单帮我省下至少三公斤行李，最后真正用到的镜头刚好覆盖草原和城市两种场景。”</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" aria-labelledby="processTitle">
+    <div class="section-head">
+      <span class="eyebrow">Process</span>
+      <h2 id="processTitle">一次国外摄影是如何完成的</h2>
+      <p>从第一次沟通到成品交付，我们把复杂环节拆成四个清晰阶段，让客户只需专注在旅程本身。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>需求沟通</h3>
+        <p>确认拍摄主题、人数、时间窗口与预算范围，评估目的地签证与季节条件，给出初步路线建议。</p>
+      </div>
+      <div class="step">
+        <h3>路线与脚本</h3>
+        <p>细化每日机位、光线时刻与备选方案，形成拍摄脚本与器材清单，并同步行李与保险建议。</p>
+      </div>
+      <div class="step">
+        <h3>境外拍摄</h3>
+        <p>按脚本执行，现场根据天气与光线灵活调整。每晚即时备份素材，确保数据安全。</p>
+      </div>
+      <div class="step">
+        <h3>后期与交付</h3>
+        <p>完成筛选、调色与精修，输出适用于打印与社交平台的多版本成片，并提供长期云盘备份。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faqTitle">国外摄影常见问题</h2>
+      <p>以下问题来自过往出境客户的高频咨询，点击标题即可展开查看。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">国外摄影需要提前多久预约？</button>
+        <div class="faq-a"><p>旺季（寒暑假、节假日与极光季）建议提前三到四个月确认档期，偏远目的地还需预留签证与机票时间；淡季通常提前六到八周即可完成路线与器材确认。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">出境拍摄时器材损坏或丢失怎么办？</button>
+        <div class="faq-a"><p>我们建议为机身镜头投保境外旅行财产险，并携带备用机身与两张以上存储卡。团队同时准备租赁渠道，可在主要城市当地补足应急设备。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到连续阴雨天气会影响成片吗？</button>
+        <div class="faq-a"><p>阴天反而是人像与城市题材的友好天气，能提供均匀柔和的散射光。风光项目会启动备选机位与行程调整机制，必要时顺延拍摄窗口，尽量保证核心场景。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">成片交付周期有多久？</button>
+        <div class="faq-a"><p>基础调色成片通常在拍摄结束后 7 到 10 个工作日内交付，精修与相册排版另需 10 到 15 个工作日，具体以项目规模与精修数量为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不会摆姿势，国外摄影也能拍好吗？</button>
+        <div class="faq-a"><p>拍摄全程有引导。我们更常用行走、转身、交谈与场景互动等自然动作，避免僵硬的摆拍，让画面保留真实的生活感。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="section-head">
+      <span class="eyebrow">Contact</span>
+      <h2 id="contactTitle">预约你的国外摄影旅程</h2>
+      <p>留下目的地与出行时间，我们会在一个工作日内回复路线建议与档期情况。</p>
+    </div>
+    <div class="split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=900&q=70" alt="出国旅行前规划国外摄影路线的地图与相机" loading="lazy">
+      </div>
+      <div class="split-text">
+        <h3>咨询方式</h3>
+        <ul>
+          <li>预约邮箱：studio@guowaiphoto.example</li>
+          <li>工作时间：周一至周日 09:00—21:00（跨时区可留言）</li>
+          <li>服务范围：海外旅拍、出境人文纪实、品牌境外取景、风光专题创作</li>
+          <li>回复时效：常规咨询 24 小时内，紧急档期 4 小时内</li>
+        </ul>
+        <div class="actions" style="margin-top:1rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" style="background:var(--surface);color:var(--primary-dark);border:1px solid var(--line)" id="openModal">查看档期说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="footer-inner">
+    <div>
+      <h3>国外摄影</h3>
+      <p style="font-size:.9rem;margin:0">专注海外旅拍与出境摄影创作，用专业流程把旅行中的光线与情绪完整记录。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#routes">海外路线</a></li>
+        <li><a href="#gear">器材清单</a></li>
+        <li><a href="#works">作品精选</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门关键词</h3>
+      <ul>
+        <li><a href="#routes">海外旅拍路线</a></li>
+        <li><a href="#gear">出境摄影器材</a></li>
+        <li><a href="#about">国外摄影师</a></li>
+        <li><a href="#works">旅拍攻略解析</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系</h3>
+      <ul>
+        <li>邮箱：studio@guowaiphoto.example</li>
+        <li>时间：09:00—21:00</li>
+        <li>覆盖 37 个国家与地区</li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 国外摄影 版权所有 · 内容仅供路线参考</span>
+    <span>国外摄影 · 海外旅拍 · 出境摄影</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">档期说明</h3>
+    <p>国外摄影档期以目的地季节与光线窗口为核心：极光与星空路线集中在冬半年，人像与城市路线多在春秋两季。我们建议先确定出行月份，再锁定具体机位与拍摄时段。</p>
+    <p>每个项目均包含路线评估、器材清单、拍摄脚本与后期交付说明。若需调整行程天数或增加拍摄主题，可在确认档期前完成方案修订。</p>
+    <button class="btn btn-primary" id="modalOk">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    primaryNav.classList.toggle('open', !open);
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#routeGrid .card'));
+  var searchInput = document.getElementById('routeSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cats = (card.dataset.cat || '');
+      var keys = (card.dataset.keywords || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = activeFilter === 'all' || cats.indexOf(activeFilter) > -1;
+      var kwOk = !kw || keys.toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* like / save */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.dataset.count, 10);
+      var span = likeBtn.querySelector('span');
+      span.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这条国外摄影路线' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的路线清单' : '已取消收藏');
+    }
+  });
+
+  /* faq */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同行伙伴');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('open'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "国外摄影",
+      "url": "#",
+      "description": "专注海外旅拍与出境摄影创作的品牌团队，提供国外摄影路线规划、器材清单与影像交付服务。",
+      "email": "studio@guowaiphoto.example",
+      "areaServed": "全球 37 个国家与地区"
+    },
+    {
+      "@type": "WebSite",
+      "name": "国外摄影",
+      "url": "#",
+      "inLanguage": "zh-CN",
+      "about": "国外摄影、海外旅拍、出境摄影",
+      "publisher": { "@id": "#organization" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "国外摄影需要提前多久预约？",
+          "acceptedAnswer": { "@type": "Answer", "text": "旺季建议提前三到四个月确认档期，淡季通常提前六到八周即可完成路线与器材确认。" }
+        },
+        {
+          "@type": "Question",
+          "name": "成片交付周期有多久？",
+          "acceptedAnswer": { "@type": "Answer", "text": "基础调色成片通常在拍摄结束后 7 到 10 个工作日内交付，精修与相册排版另需 10 到 15 个工作日。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
